@@ -10,9 +10,21 @@ TVCA 公關組做「活動報到 Web App」「Dashboard 每日自動填表」「
 | `examples/e2e.py` | 用 playwright-cli 登入已部署的網頁應用程式，跑測試腳本 |
 | `examples/secret.py` | 密碼存取：Mac 鑰匙圈／Windows 認證管理員 |
 
+## 拿到這份、之後更新
+
+這是私人 repo，要先請擁有者把你的 GitHub 帳號加成協作者（Settings → Collaborators），收到邀請信按接受。
+Windows 要先裝 Git（`winget install Git.Git`）；第一次 clone 會跳瀏覽器要你登入 GitHub。
+
+```
+git clone https://github.com/d26426611/tvca-appsscript-notes.git docs/appsscript-notes   # 在你的專案資料夾裡執行
+git -C docs/appsscript-notes pull                                                          # 之後拿最新版
+```
+
+不要直接改 clone 下來的檔案（pull 時會衝突）；有新的坑或做法，告訴擁有者補進來。
+
 ## 怎麼用
 
-把整個資料夾放進你的專案（例如 `docs/appsscript-notes/`），在專案的 `CLAUDE.md` 加一行：
+放進你的專案後（上面的 `docs/appsscript-notes/`），在專案的 `CLAUDE.md` 加一行：
 
 ```
 做 Apps Script、試算表自動化、playwright-cli 相關的事之前，先讀 docs/appsscript-notes/NOTES.md。
