@@ -1,0 +1,2 @@
+# Apps Script 編輯器一律 LF；Windows 上轉成 CRLF 的話逐字比對會永遠不一致
+* text=auto eol=lf
