@@ -12,8 +12,7 @@ TVCA 公關組做「活動報到 Web App」「Dashboard 每日自動填表」「
 
 ## 拿到這份、之後更新
 
-這是私人 repo，要先請擁有者把你的 GitHub 帳號加成協作者（Settings → Collaborators），收到邀請信按接受。
-Windows 要先裝 Git（`winget install Git.Git`）；第一次 clone 會跳瀏覽器要你登入 GitHub。
+公開的 repo，不用 GitHub 帳號。Windows 要先裝 Git（`winget install Git.Git`，裝完重開終端機）。
 
 ```
 git clone https://github.com/d26426611/tvca-appsscript-notes.git docs/appsscript-notes   # 在你的專案資料夾裡執行
